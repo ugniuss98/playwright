@@ -1,0 +1,14 @@
+{
+  "name": "playwright",
+  "description": "Adds the Playwright MCP server so Claude Code can drive a real browser for testing and automation.",
+  "version": "0.1.0",
+  "author": {
+    "name": "ugniuss98"
+  },
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@latest"]
+    }
+  }
+}

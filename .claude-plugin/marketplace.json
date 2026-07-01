@@ -1,0 +1,14 @@
+{
+  "name": "ugniuss98-playwright-plugins",
+  "owner": {
+    "name": "ugniuss98"
+  },
+  "plugins": [
+    {
+      "name": "playwright",
+      "source": "./plugins/playwright",
+      "description": "Adds the Playwright MCP server so Claude Code can drive a real browser for testing and automation.",
+      "version": "0.1.0"
+    }
+  ]
+}
